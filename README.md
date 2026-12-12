@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://64.media.tumblr.com/d7f8aadc08e1162a3ffdbf52dacb48da/f83467379c46b182-37/s540x810/2ca1281519dc51fadf6024051e113bec8c2cfba3.pnj" />
-</p>
-
 # Peacespeaker, the Anti-Violence Sword (For BG2EE)
 
 Embark on a short quest featuring a sentient scimitar, an apprentice who's in ***way*** over her head, & a grumpy Cowled Wizard. 
